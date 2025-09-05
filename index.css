@@ -1,0 +1,50 @@
+/* Universal */
+* {
+    box-sizing: border-box;
+}
+
+/* Type or Tag */
+p {
+    margin-block: 1.5rem;
+}
+
+/* Classname */
+.class {
+    text-decoration: underline;
+}
+
+/* ID */
+#id {
+    font-family: monospace;
+}
+
+/* Relational */
+li:has(a) {
+    display: flex;
+}
+
+/*descendant*/
+header h1{
+
+}
+
+/*child*/
+header > h1{
+
+}
+
+/*genral sibling*/
+h1 ~p{
+
+}
+
+/* Chained */
+h1, p {
+    /* selects both elements */
+}
+
+/* Adjacent sibling */
+h1 + p {
+    /* selects a Paragraph that follows an h1 */
+}
+
